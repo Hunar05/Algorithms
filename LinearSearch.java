@@ -1,4 +1,4 @@
-
+/* 
 public class LinearSearch {
 
 static int LinearSearch(int[] Array,int target){
@@ -25,3 +25,5 @@ public static void main(String[] args) {
     }
 }
 }
+*/
+
