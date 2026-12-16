@@ -1,4 +1,4 @@
-
+/* 
 public class QuickSort {
 
     static void QuickSort(int [] Array,int left,int right){
@@ -50,3 +50,4 @@ public class QuickSort {
         }
     }
 }
+*/
